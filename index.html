@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Smily 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* TAP TO START */
+#tapScreen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2em;
+  z-index: 999;
+  cursor: pointer;
+}
+
+/* NAME */
+h1 {
+  margin-top: 40px;
+  font-size: 3.6em;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 35px #ff3366; transform: scale(1.08); }
+}
+
+.card {
+  background: rgba(255,255,255,0.2);
+  width: 85%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+p {
+  font-size: 1.3em;
+  line-height: 1.7;
+}
+
+/* SLIDESHOW */
+.slideshow {
+  position: relative;
+  width: 220px;
+  height: 260px;
+  margin: 25px auto;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 4px solid white;
+  background: #000;
+}
+
+.slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  animation: slideShow 32s infinite;
+}
+
+.slideshow img:nth-child(1){animation-delay:0s;}
+.slideshow img:nth-child(2){animation-delay:4s;}
+.slideshow img:nth-child(3){animation-delay:8s;}
+.slideshow img:nth-child(4){animation-delay:12s;}
+.slideshow img:nth-child(5){animation-delay:16s;}
+.slideshow img:nth-child(6){animation-delay:20s;}
+.slideshow img:nth-child(7){animation-delay:24s;}
+.slideshow img:nth-child(8){animation-delay:28s;}
+
+@keyframes slideShow {
+  0%{opacity:0;}
+  10%{opacity:1;}
+  30%{opacity:1;}
+  40%{opacity:0;}
+  100%{opacity:0;}
+}
+
+/* VIDEO SECTION */
+.video-section {
+  position: relative;
+  width: 90%;
+  max-width: 360px;
+  height: 240px;
+  margin: 40px auto;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
+}
+
+.video-bg {
+  position: absolute;
+  inset: 0;
+  background: url('smily.jpeg') center/cover no-repeat;
+  filter: blur(16px) brightness(0.6);
+  transform: scale(1.2);
+  z-index: 1;
+}
+
+.memory-text {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  font-size: 1.3em;
+  font-style: italic;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(0,0,0,0.9);
+  pointer-events: none;
+}
+
+.video-section video {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  border-radius: 25px;
+}
+
+/* FLOATING HEARTS */
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(100vh); opacity: 1; }
+  to { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="tapScreen">💖 Tap to Start the Surprise 💖</div>
+
+<audio id="music" loop>
+  <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Scott_Holmes_Music/Happy_Music/Scott_Holmes_Music_-_04_-_Happy_Whistling_Ukulele.mp3">
+</audio>
+
+<h1>🎉 Happy Birthday Smily...💖 🎂</h1>
+
+<div class="card">
+
+<p>
+  To my best friend Smily 💕<br><br>
+
+  Smily, you have been my best friend since 8th class, and it’s been more than six years of a bond that means more to me than I can ever fully explain 💕✨.<br><br>
+
+  From our school days, we shared laughter 😄, silly arguments 🤍, unforgettable memories 📸, and moments that shaped who we are today 🌸. Every phase of life felt easier and brighter because you were a part of it 🌈.<br><br>
+
+  Even though life has taken us on different paths, you have always remained my constant 🫶, my comfort 🤍, and my safe place 🏡. Your presence in my life is something I truly value 💖, and no one can ever replace the place you hold in my heart ❤️.<br><br>
+
+  You understand me in a way no one else does 🤝, and that connection is something I will always cherish ✨. No matter where life takes us, I promise to always be there for you 🤍, to support you 🌻, to celebrate your happiness 🎉, and to stand by your side through everything 💪.<br><br>
+
+  Happy Birthday, Smily ❤️, You will always be my best friend, today and forever 🫶✨
+</p>
+
+
+<h2>📸 Our Beautiful Memories 💕</h2>
+
+<div class="slideshow">
+  <img src="smily.jpeg">
+  <img src="smily1.jpeg">
+  <img src="smily2.jpeg">
+  <img src="smily3.jpeg">
+  <img src="smily4.jpeg">
+  <img src="smily5.jpeg">
+  <img src="smily6.jpeg">
+  <img src="smily7.jpeg">
+</div>
+
+<h2>🎥 A Special Memory 💕</h2>
+
+<div class="video-section">
+  <div class="video-bg"></div>
+  <div class="memory-text">
+    “Even when blurred, these moments live forever in my heart.” 💭❤️
+  </div>
+  <video controls playsinline>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+</div>
+
+</div>
+
+<script>
+document.getElementById("tapScreen").onclick = () => {
+  document.getElementById("tapScreen").style.display = "none";
+  document.getElementById("music").play();
+};
+
+function createHeart() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "💖";
+  h.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 6000);
+}
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
